@@ -1,7 +1,7 @@
 // Daily job: search GitHub, rank, check, and write data files only if the run is good.
 // Usage: GH_TOKEN=... node scripts/fetch.ts
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
-import { utcDate, windowStart } from "../lib/metrics.ts";
+import { utcDate, windowStart, addDays } from "../lib/metrics.ts";
 import { toRepo, rankList, topLanguages, checkRun, slug, toCsv, type Repo, type Batch, type Prev } from "../lib/job.ts";
 
 const token = process.env.GH_TOKEN;
@@ -84,9 +84,31 @@ if (problems.length && process.env.FORCE !== "1") {
 const keep = new Set(Object.values(lists).flat());
 const kept = Object.fromEntries(Object.entries(repos).filter(([id]) => keep.has(Number(id))));
 
+// X handles from GitHub profiles, for owners in the two top 100s, so posts can tag them.
+// New owners are looked up, known ones every 30 days; a failed lookup is retried tomorrow and never holds the run.
+const owners: Record<string, { x: string | null; checked: string }> = readJson("data/owners.json") ?? {};
+const due = [...new Set([...lists["12m"].slice(0, 100), ...lists["30d"].slice(0, 100)].map((id) => repos[id].owner))]
+  .filter((o) => !owners[o] || owners[o].checked <= addDays(today, -30))
+  .slice(0, 300);
+for (const login of due) {
+  await sleep(250);
+  try {
+    const res = await fetch(`https://api.github.com/users/${encodeURIComponent(login)}`, {
+      headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28" },
+    });
+    if (!res.ok) throw new Error(String(res.status));
+    const u = await res.json();
+    owners[login] = { x: u.twitter_username || null, checked: today };
+  } catch (e) {
+    console.warn(`owner ${login}: ${(e as Error).message}`);
+  }
+}
+console.log(`owners: ${due.length} looked up, ${Object.values(owners).filter((o) => o.x).length} with an X handle`);
+
 mkdirSync("data/snapshots", { recursive: true });
 mkdirSync("public", { recursive: true });
 const generated_at = new Date().toISOString();
+writeFileSync("data/owners.json", JSON.stringify(owners, null, 1) + "\n");
 writeFileSync("data/languages.json", JSON.stringify(langs, null, 1) + "\n");
 writeFileSync(
   "data/latest.json",

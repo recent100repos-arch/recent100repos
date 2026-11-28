@@ -44,7 +44,31 @@ function Spark({ data, since }: { data: number[] | null; since: string }) {
   );
 }
 
-export default function Table({ rows, trackingSince }: { rows: Row[]; trackingSince: string }) {
+const SITE = "https://www.recent100.live";
+
+// "Share your rank" kit: a prefilled X post and the README badge, for owners.
+function Share({ r, list, path }: { r: Row; list: string; path: string }) {
+  const [copied, setCopied] = useState(false);
+  const text = `We're #${r.rank} on Recent 100, ${list}: ${r.full_name}`;
+  const post = `https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(SITE + path)}`;
+  const badge = `[![Recent 100](${SITE}/badge/${r.full_name}.svg)](${SITE})`;
+  const btn = "relative z-[1] rounded border border-hairline px-1.5 hover:border-accent hover:text-text focus-visible:opacity-100";
+  return (
+    <span className="flex gap-1.5 sm:opacity-0 sm:transition-opacity sm:group-hover:opacity-100 sm:group-focus-within:opacity-100">
+      <a href={post} target="_blank" rel="noopener" className={btn} aria-label={`Post ${r.full_name}'s rank on X`}>Post #{r.rank}</a>
+      <button
+        type="button"
+        className={btn}
+        aria-label={`Copy README badge for ${r.full_name}`}
+        onClick={() => navigator.clipboard?.writeText(badge).then(() => { setCopied(true); setTimeout(() => setCopied(false), 1500); })}
+      >
+        {copied ? "Copied" : "Badge"}
+      </button>
+    </span>
+  );
+}
+
+export default function Table({ rows, trackingSince, list, path }: { rows: Row[]; trackingSince: string; list: string; path: string }) {
   const [q, setQ] = useState("");
   const [sort, setSort] = useState<Sort>("stars");
   const input = useRef<HTMLInputElement>(null);
@@ -176,6 +200,7 @@ export default function Table({ rows, trackingSince }: { rows: Row[]; trackingSi
                   <span className="num sm:hidden"><Delta d={r.delta} /></span>
                   <span className="num sm:hidden">{ageLabel(r.age)}</span>
                   {r.flags.map((f) => <span key={f} className="rounded border border-hairline px-1 sm:hidden">{f}</span>)}
+                  <Share r={r} list={list} path={path} />
                 </div>
               </td>
               <td className="num px-2 text-right align-top pt-3 text-[13px] sm:align-middle sm:pt-0" aria-label={`${r.stars.toLocaleString("en-US")} stars`} title={r.stars.toLocaleString("en-US")}>

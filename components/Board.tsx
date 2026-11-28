@@ -71,7 +71,12 @@ export default function Board({ window, lang }: Props) {
           ))}
         </nav>
 
-        <Table rows={data} trackingSince={info.trackingSince} />
+        <Table
+          rows={data}
+          trackingSince={info.trackingSince}
+          list={`the most-starred new GitHub repos of the last ${window === "12m" ? "12 months" : "30 days"}${language ? ` in ${language.name}` : ""}`}
+          path={`${base}${language ? `/lang/${language.slug}` : ""}` || "/"}
+        />
       </main>
     </>
   );

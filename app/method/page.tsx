@@ -92,6 +92,18 @@ export default function Method() {
         <p>None. Repos are hidden only for clear abuse, and each one is listed here with the reason.</p>
       )}
 
+      <H>For repo owners</H>
+      <p>
+        Every row has a <b className="text-text">Post</b> button with a ready-made X post, and a <b className="text-text">Badge</b> button that copies
+        this Markdown for your README:
+      </p>
+      <p className="mt-2"><Code>[![Recent 100](https://www.recent100.live/badge/OWNER/REPO.svg)](https://www.recent100.live)</Code></p>
+      <p className="mt-3">
+        The badge shows the repo&apos;s place in the 12-month top 100, or else the 30-day top 100, and updates with each daily
+        run (GitHub caches images for a while). The daily job also stores the X username that owners list on their GitHub
+        profile, in <Code>data/owners.json</Code>, so posts about the list can tag them.
+      </p>
+
       <H>Data</H>
       <p>
         Today&apos;s lists as CSV: <a className="underline underline-offset-4" href="/latest.csv">12 months</a>,{" "}

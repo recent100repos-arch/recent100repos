@@ -130,3 +130,11 @@ export function rows(key: string, limit = 100): Row[] {
     };
   });
 }
+
+// For the README badge: repo name (lower case) to id, plus the repos that hold a top-100 place.
+export function badgeLookup() {
+  const { latest } = load();
+  const ids = new Map(Object.values(latest.repos).map((r) => [r.full_name.toLowerCase(), r.id]));
+  const top = new Set([...(latest.lists["12m"] ?? []).slice(0, 100), ...(latest.lists["30d"] ?? []).slice(0, 100)]);
+  return { ids, lists: latest.lists, ranked: [...top].map((id) => latest.repos[id].full_name) };
+}
