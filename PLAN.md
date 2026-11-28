@@ -83,7 +83,7 @@ GitHub Actions, `cron: "17 1 * * *"` (an odd minute, since top-of-hour runs are 
   - top 100 per language for 12 months: 15 calls;
   - top 100 per language for 30 days: 15 calls.
 - Languages: the 15 most common in the 12-month top 1,000, recomputed on the 1st of each month. Repos with no language appear only in the overall lists.
-- Retries: 403, 422 and 5xx up to 3 times, honouring `Retry-After` and `x-ratelimit-reset`; after that the run fails.
+- Retries: 403, 422, 429 and 5xx up to 4 times, honouring `Retry-After` and `x-ratelimit-reset`, otherwise waiting 1, 2, 4, then 5 minutes (secondary rate limits give no wait time); after that the run fails.
 - Token: a fine-grained PAT with no scopes, stored as the Actions secret `GH_SEARCH_TOKEN`.
 - Ranks are computed by the job: merge all batches of a list, remove duplicates by repo id, sort by stars descending then id ascending, number 1..N.
 

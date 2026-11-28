@@ -7,7 +7,7 @@ import { toRepo, rankList, topLanguages, checkRun, slug, toCsv, type Repo, type 
 const token = process.env.GH_TOKEN;
 if (!token) throw new Error("GH_TOKEN is not set");
 
-const PACE_MS = 2500; // 24 calls a minute, under the 30/min search limit
+const PACE_MS = 4000; // 15 calls a minute: well under the 30/min search limit, and gentler on secondary limits
 const today = utcDate(new Date());
 const runId = process.env.GITHUB_RUN_ID ?? `local-${Date.now()}`;
 const readJson = (p: string) => (existsSync(p) ? JSON.parse(readFileSync(p, "utf8")) : null);
@@ -26,12 +26,12 @@ async function search(q: string, page: number): Promise<Batch> {
     });
     if (res.ok) return res.json();
     const retryable = [403, 422, 429].includes(res.status) || res.status >= 500;
-    if (!retryable || attempt >= 3) throw new Error(`${res.status} on ${q} page ${page}: ${await res.text()}`);
+    if (!retryable || attempt >= 4) throw new Error(`${res.status} on ${q} page ${page}: ${await res.text()}`);
     const retryAfter = Number(res.headers.get("retry-after"));
     const reset = Number(res.headers.get("x-ratelimit-reset"));
-    const wait = retryAfter ? retryAfter * 1000 : reset && res.headers.get("x-ratelimit-remaining") === "0" ? reset * 1000 - Date.now() + 1000 : 5000 * 2 ** attempt;
+    const wait = retryAfter ? retryAfter * 1000 : reset && res.headers.get("x-ratelimit-remaining") === "0" ? reset * 1000 - Date.now() + 1000 : 60_000 * 2 ** attempt; // secondary limits give no time; GitHub asks for at least a minute
     console.warn(`retry ${attempt + 1} after ${res.status}, waiting ${Math.round(wait / 1000)}s`);
-    await sleep(Math.min(wait, 120_000));
+    await sleep(Math.min(wait, 300_000));
   }
 }
 

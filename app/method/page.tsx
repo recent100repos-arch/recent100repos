@@ -47,7 +47,7 @@ export default function Method() {
       <H>When a day is published</H>
       <p>Each run is published only if every check passes:</p>
       <ul className="mt-2 list-disc pl-5 space-y-1">
-        <li>every call succeeded (up to 3 retries);</li>
+        <li>every call succeeded (up to 4 retries);</li>
         <li>GitHub reported complete results for every batch;</li>
         <li>each list has the expected number of rows (within 2%, as order can shift between batches);</li>
         <li>the 12-month top 100 overlaps yesterday&apos;s by at least 80;</li>
