@@ -1,0 +1,27 @@
+name: watchdog
+on:
+  schedule:
+    - cron: "43 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Open an issue if there is no good run for 36 hours
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gen=$(node -p "require('./data/latest.json').generated_at" 2>/dev/null || echo 1970-01-01T00:00:00Z)
+          age=$(( ($(date +%s) - $(date -d "$gen" +%s)) / 3600 ))
+          echo "Last good run: $gen ($age h ago)"
+          if [ "$age" -ge 36 ]; then
+            gh label create stale-data --force >/dev/null
+            open=$(gh issue list --label stale-data --state open --json number --jq length)
+            [ "$open" = "0" ] && gh issue create --label stale-data \
+              --title "No good data run for ${age} hours" \
+              --body "Last good run: $gen. Check the daily workflow runs." || true
+          fi
