@@ -275,7 +275,7 @@ Unverified claims to check against current docs before build: the 60-day schedul
 |---|---|---|---|
 | 1 | Storage: JSON in the repo, or Supabase | JSON in the repo | Step 1 |
 | 2 | Which GitHub account holds the repo | your personal account | Step 1 |
-| 3 | Name and domain (no "GitHub" in it) | Decided 28 Nov 2026: keep "Recent 100"; domain pending | Step 2 launch |
+| 3 | Name and domain (no "GitHub" in it) | Decided 28 Nov 2026: "Recent 100" at www.recent100.live (GoDaddy, apex redirects to www) | Step 2 launch |
 | 4 | Start on Vercel Hobby or Pro | Hobby, move to Pro before any sponsor | Step 2 launch |
 | 5 | Archived repos: keep with a flag, or drop | keep with a flag | Step 2 |
 | 6 | Weekly digest on Buttondown | later, if traffic | Step 4 |
