@@ -94,7 +94,7 @@ A run is published only if every check passes:
 - `incomplete_results` was false on every batch;
 - each list has the expected rows (1,000, or 100 per language, or fewer only if the window holds fewer);
 - the 12-month top 100 overlaps yesterday's by at least 80%;
-- no repo's stars fell more than 20% since yesterday.
+- no more than 5% of tracked repos fell more than 20% in stars since yesterday (single drops are real: GitHub purges fake stars from spam rings).
 
 If a check fails, nothing is published, the reason is recorded, and the site keeps yesterday's data with a "data held: reason" note. A manual override re-runs with `workflow_dispatch`.
 

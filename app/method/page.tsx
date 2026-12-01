@@ -51,7 +51,7 @@ export default function Method() {
         <li>GitHub reported complete results for every batch;</li>
         <li>each list has the expected number of rows (within 2%, as order can shift between batches);</li>
         <li>the 12-month top 100 overlaps yesterday&apos;s by at least 80;</li>
-        <li>no repo lost more than 20% of its stars since yesterday.</li>
+        <li>no more than 5% of tracked repos lost over 20% of their stars since yesterday (single repos do drop when GitHub removes fake stars).</li>
       </ul>
       <p className="mt-3">Otherwise yesterday&apos;s data stays up. Data older than 48 hours carries a notice on every page.</p>
 

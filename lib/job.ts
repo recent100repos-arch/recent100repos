@@ -79,10 +79,13 @@ export function checkRun(
     const before = new Set(prev.lists["12m"].slice(0, 100));
     const overlap = lists["12m"].slice(0, 100).filter((id) => before.has(id)).length;
     if (overlap < 80) problems.push(`12m top 100 overlaps yesterday by ${overlap}, need 80`);
-    for (const [id, r] of Object.entries(repos)) {
+    // A few repos losing stars is real (GitHub purging fake stars from spam rings); many at once means bad data.
+    const fell = Object.entries(repos).filter(([id, r]) => {
       const was = prev.repos[id]?.stars;
-      if (was && r.stars < was * 0.8) problems.push(`${r.full_name} fell from ${was} to ${r.stars} stars`);
-    }
+      return was && r.stars < was * 0.8;
+    });
+    const tracked = Object.keys(repos).filter((id) => prev.repos[id]).length;
+    if (fell.length > tracked * 0.05) problems.push(`${fell.length} of ${tracked} repos fell more than 20% in stars`);
   }
   return problems;
 }

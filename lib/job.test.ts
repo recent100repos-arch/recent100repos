@@ -21,8 +21,11 @@ test("checkRun passes a clean run and catches each failure", () => {
   assert.equal(checkRun(lists, { "12m": 100 }, ["12m batch 3"], repos, null).length, 1);
   const prevLists = { "12m": Array.from({ length: 100 }, (_, i) => i + 500) };
   assert.match(checkRun(lists, { "12m": 100 }, [], repos, { lists: prevLists, repos: {} })[0], /overlaps/);
-  const prevRepos = { "1": { stars: 5000 } };
-  assert.match(checkRun(lists, { "12m": 100 }, [], repos, { lists, repos: prevRepos }).join(), /fell/);
+  const allPrev = Object.fromEntries(Object.entries(repos).map(([id, r]) => [id, { stars: r.stars }]));
+  // one repo losing fake stars is published; a broad drop (6 of 100) is held
+  assert.deepEqual(checkRun(lists, { "12m": 100 }, [], repos, { lists, repos: { ...allPrev, "1": { stars: 5000 } } }), []);
+  const broad = { ...allPrev, ...Object.fromEntries([1, 2, 3, 4, 5, 6].map((id) => [id, { stars: 5000 }])) };
+  assert.match(checkRun(lists, { "12m": 100 }, [], repos, { lists, repos: broad }).join(), /6 of 100 repos fell/);
 });
 
 test("slug and csv escaping", () => {
