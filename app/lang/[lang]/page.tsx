@@ -9,7 +9,11 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
   const name = meta().languages.find((l) => l.slug === lang)?.name;
-  return { title: `Recent 100: top new ${name} repos (12 months)` };
+  return {
+    title: `Recent 100: top new ${name} repos (12 months)`,
+    description: `The 100 most-starred ${name} repos created on GitHub in the last 12 months, ranked by stars and refreshed daily.`,
+    alternates: { canonical: `/lang/${lang}` },
+  };
 }
 export default async function Page({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;

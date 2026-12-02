@@ -13,9 +13,18 @@ export default function Board({ window, lang }: Props) {
   const base = window === "30d" ? "/30d" : "";
   const time = info.generated_at.slice(11, 16);
   const title = `${window === "12m" ? "Top 100 new repos of the last 12 months" : "Top 100 new repos of the last 30 days"}${language ? ` in ${language.name}` : ""}`;
+  const path = `${base}${language ? `/lang/${language.slug}` : ""}` || "/";
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: title,
+    url: `https://www.recent100.live${path}`,
+    itemListElement: data.map((r) => ({ "@type": "ListItem", position: r.rank, name: r.full_name, url: r.url })),
+  };
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <header className="sticky top-0 z-20 border-b border-hairline bg-bg/85 backdrop-blur-md">
         <div className="mx-auto flex h-14 max-w-[1120px] items-center gap-4 px-4">
           <Link href="/" className="flex items-center gap-2 font-semibold tracking-tight">
@@ -75,7 +84,7 @@ export default function Board({ window, lang }: Props) {
           rows={data}
           trackingSince={info.trackingSince}
           list={`the most-starred new GitHub repos of the last ${window === "12m" ? "12 months" : "30 days"}${language ? ` in ${language.name}` : ""}`}
-          path={`${base}${language ? `/lang/${language.slug}` : ""}` || "/"}
+          path={path}
         />
       </main>
     </>

@@ -1,7 +1,11 @@
 import Link from "next/link";
 import { meta, hiddenList } from "@/lib/data.ts";
 
-export const metadata = { title: "Recent 100: method" };
+export const metadata = {
+  title: "Recent 100: method",
+  description: "How Recent 100 ranks new GitHub repos: the daily data job, the queries, publish checks, flags and numbers explained.",
+  alternates: { canonical: "/method" },
+};
 
 const H = ({ children }: { children: React.ReactNode }) => (
   <h2 className="mt-10 mb-3 text-[17px] font-semibold tracking-tight">{children}</h2>
