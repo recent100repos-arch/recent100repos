@@ -5,6 +5,7 @@ import Link from "next/link";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.recent100.live"),
   title: "Recent 100: the most-starred new repos",
   description: "The 100 most-starred repositories created in the last 12 months and the last 30 days, refreshed daily from GitHub data.",
 };
