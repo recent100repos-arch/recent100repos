@@ -1022,5 +1022,41 @@
  "sous-labs": {
   "x": null,
   "checked": "2026-12-04"
+ },
+ "microsoft": {
+  "x": "OpenAtMicrosoft",
+  "checked": "2026-12-05"
+ },
+ "margbug01": {
+  "x": null,
+  "checked": "2026-12-05"
+ },
+ "luka0x12": {
+  "x": null,
+  "checked": "2026-12-05"
+ },
+ "Forward-Future": {
+  "x": null,
+  "checked": "2026-12-05"
+ },
+ "tyr0nsur": {
+  "x": null,
+  "checked": "2026-12-05"
+ },
+ "sostenesfreitas": {
+  "x": null,
+  "checked": "2026-12-05"
+ },
+ "alexeyw": {
+  "x": null,
+  "checked": "2026-12-05"
+ },
+ "21stware": {
+  "x": null,
+  "checked": "2026-12-05"
+ },
+ "mankidev": {
+  "x": null,
+  "checked": "2026-12-05"
  }
 }
