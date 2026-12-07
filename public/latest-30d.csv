@@ -1,101 +1,101 @@
 rank,repo,stars,forks,language,created_at,description
-1,erkamyaman/rust-anything,14419,1221,Rust,2026-11-16,"Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift."
-2,ersinkoc/phonebox,12492,1261,JavaScript,2026-11-07,"Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required."
-3,wrong-nebula/forma,9909,792,Rust,2026-12-02,"A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
-4,huami1314/GestaltX,9351,2797,Swift,2026-11-09,"An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups."
-5,4lwayz/portwatch-vi,8570,261,JavaScript,2026-11-21,"Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily."
-6,Hut-hzf/ung220z-tool,7387,1591,Python,2026-11-15,ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。
-7,nvdriver/nvdriver,7077,915,Rust,2026-11-27,
-8,EL4CTEO/fast-anything,6667,523,Rust,2026-11-21,"Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R."
-9,pithings/unkernel,6516,503,TypeScript,2026-11-12,"A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second."
-10,krisgfx9/Wireless-Device-Battery-Monitor,6315,541,C++,2026-11-16,"Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices."
-11,simplexai-labs/linger,6203,556,TypeScript,2026-11-10,"Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own."
-12,alesha-pro/llm.asm,6137,902,Assembly,2026-11-25,"Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload)."
-13,Eynnzerr/TelemetryCleaner,5835,372,Kotlin,2026-11-11,基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块
-14,AFK-surf/xnulinux,5725,338,C,2026-11-20,XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)
-15,deepseek-ai/chat-demo,5669,1380,TypeScript,2026-11-12,Chat Demo
-16,nexu-io/opengame,5647,868,TypeScript,2026-11-25,"The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
-17,XinaTian/MROffice,5068,286,TypeScript,2026-11-10,"MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Claude, ChatGPT, Codex."
-18,Reukix/Reloc,4919,1440,Swift,2026-11-25,iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)
-19,WhiteBr1ck/agy-powertools,4811,235,JavaScript,2026-11-16,Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板
-20,gary23w/f-ck_data_brokers,4698,438,Python,2026-11-26,"f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
-21,RMvdesi/obsidian-prism,4639,222,JavaScript,2026-11-17,"Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)"
-22,DeadInternetStudios/100x-engineer-skill,4492,422,JavaScript,2026-11-23,"100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code"
-23,jhaizhou-ops/S2Arm,4447,718,C#,2026-11-08,"Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。"
-24,tangerineturtle1/NX2navi,4350,362,C,2026-11-07,
-25,ZiChuanLan/freebie-radar,4287,593,TypeScript,2026-11-12,白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送
-26,FrigadeHQ/yogurt,4237,403,TypeScript,2026-11-10,"Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies."
-27,INK-Q/agy-fast,4191,214,TypeScript,2026-11-19,"Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs."
-28,Koimsurai/Arke,4113,206,Rust,2026-11-08,"A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI."
-29,gelenmedya/rustyfiles,3794,243,Rust,2026-11-07,"A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust."
-30,mxhm11cr/WSM,3789,236,C++,2026-12-02,"Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
-31,pierridotite/mobile-agent-testers,3708,411,Python,2026-11-16,"20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs"
-32,opensetlabs/openset-llm,3490,391,Python,2026-11-13,"Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server."
-33,imxieyi/Kernarium,3421,366,C++,2026-11-07,Run real Linux kernel natively on iOS
-34,HolyArrs/HolyArrs,3394,229,Go,2026-11-09,"One self-hosted app for your shows, movies and music."
-35,iamajmeena/neonclipping,3307,235,Python,2026-11-19,"Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM)."
-36,apex-compute/ANR,3285,78,C++,2026-11-11,Apex Neural Rendering (ANR) by Apex Compute
-37,Kianuni/Erosion-CN,3254,532,Swift,2026-11-10,"iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)"
-38,sybil-solutions/inference-optimisation-skill,3251,313,Python,2026-11-16,"Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization"
-39,Immortal-Protocols/lastbook,3235,414,Python,2026-11-12,"Offline knowledge AI, maps and videos for survival and rebuilding"
-40,Noniv/abyssal-garden,3214,472,JavaScript,2026-11-12,"A dreamy underwater world you can swim through in your browser: swaying kelp forests, sunbeams, a sunken ship and manta rays. Everything is generated by code with WebGPU (no images, models or sound files), all in a single 97 KB HTML file."
-41,erkamyaman/unslop-anything,3070,275,JavaScript,2026-11-09,"Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites."
-42,xikhar/papercraft,3068,280,JavaScript,2026-11-21,"Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style"
-43,baidu/Unlimited-SVG,2968,232,Python,2026-11-25,Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything
-44,qianyiai/KuroCat,2868,381,Rust,2026-11-21,KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)
-45,CzzzzzzJ/mdldm-maitian,2744,662,JavaScript,2026-11-14,麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏
-46,Lemxy/WinRust,2639,161,Rust,2026-11-17,"Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe."
-47,microsoft/FreeHand,2572,198,Python,2026-11-17,"Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran."
-48,Nwflower/Reims-Go,2552,215,Go,2026-11-28,Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机
-49,igawa6/peanuts-native,2377,263,C,2026-11-12,
-50,gamingwithhomie/larp,2335,397,HLSL,2026-12-05,"larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
-51,Avaneesh-Inamdar/Stream-Tube-Desktop,2297,241,Rust,2026-11-22,"Native YouTube client for Windows, Linux and Android, with SponsorBlock, DeArrow and Return YouTube Dislike built in. No ads, no tracking."
-52,Goblinmine/homelab-diagram,2259,193,C#,2026-11-07,"Browser editor for homelab network diagrams that knows switch ports, VLANs, servers and VMs. Describe your lab or let an AI do it, then fine-tune by drag and drop. C#/Blazor."
-53,HybridRobotics/supermimic,2252,196,Python,2026-11-10,Humanoid whole-body motion tracking with one differentiable world model.
-54,os6/nospeaker,2238,143,Swift,2026-11-22,make your macbook's trackpad talk using its haptic motor
-55,beautifulrem/tdl-next,2232,51,Rust,2026-11-26,"A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI."
-56,lobomfz/VIctory-xmem,2225,532,Rust,2026-11-28,
-57,agentes-chat/agentes-chat,2212,467,TypeScript,2026-11-09,"Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0."
-58,haziqahmedqasmi/PeakCut,2212,649,Python,2026-11-14,"AI clipping for long videos and live streams: captioned 9:16 clips for Shorts, Reels and TikTok. Self-hosted with your own AI key, or the full version at peakcut.live."
-59,ybblab/Jiumi,2161,94,Kotlin,2026-11-13,揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.
-60,nihui/h3-ncnn-vulkan,2112,230,C++,2026-11-19,"ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references"
-61,adriadam10/mkw-recomp,2068,166,C,2026-11-09,Static recompilation of Mario Kart World (Nintendo Switch 2) to a native PC program
-62,sol1560/Captae,2033,254,Rust,2026-11-26,"Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
-63,robbietilton/Editroom,2028,278,Swift,2026-11-16,Fast and powerful video editing for Mac
-64,clipy-recorder/clipy,2010,4290,Rust,2026-11-22,The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.
-65,isaac-btw/AmericasLauncher,2002,159,C#,2026-11-25,"A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in."
-66,fengyiqicoder/awesome-fable-5.2,1956,118,,2026-11-10,"Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 286 live works (every link checked) + 165 video demos, each with a GIF preview and creator credit. Updated daily."
-67,margbug01/MyDouyin,1955,184,Go,2026-11-15,开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client
-68,joshpuckett/allo,1877,47,Python,2026-11-15,"Allo is your friendly neighborhood typeface, free and open source"
-69,omonkeyz/xbox-emulator,1833,117,Rust,2026-11-21,Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)
-70,zephyr4123/snug,1830,152,Swift,2026-11-13,"让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控、RustDesk（自建服务器）与向日葵（官方适配版）：每台设备专属屏幕，画面铺满无黑边；触摸、桌面两种模式；原生触屏手势，App 资源库。Make your remote Mac native on any device. Works with UU Remote, CrossDesk, AskLink, RustDesk (self-hosted) and Sunlogin (official port): a dedicated screen per device, touch and desktop modes, native touch gestures and an App Library."
-71,tyr0nsur/Darner,1795,236,HLSL,2026-11-25,Darner: an emulator for Xbox Series X|S games on Windows PCs. Mirror synced every minute. Please report issues and submit PRs to the official repository.
-72,openai/mcpfs,1752,88,Rust,2026-12-01,MCP Filesystem Tools
-73,leanprover-community/riemann-hypothesis,1724,587,Lean,2026-11-20,"Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community."
-74,deterministic-machines/deslop-please,1724,101,Rust,2026-11-22,Bring (back) sanity to your code
-75,zortos293/XSEmu,1647,129,Rust,2026-11-23,"Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL."
-76,luka0x12/Lyra,1646,184,Python,2026-12-02,"A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
-77,laravel/go,1631,63,TypeScript,2026-11-10,Laravel Go is a full-stack web framework for ambitious applications.
-78,siliconjungle/shapeshift-labs-ink-studio,1568,121,JavaScript,2026-11-16,"Sculpting, animation and simulation toolkit for pixel-art Gaussian splats"
-79,kolbicz/WQFiles,1565,122,Objective-C,2026-11-09,"File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)"
-80,JDhruv14/line-art-animation,1540,207,TypeScript,2026-11-10,"A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle."
-81,ferloom/Wireless-Device-Battery-Monitor,1514,138,Rust,2026-11-22,BatteryHub - Rewritten in Rust
-82,danielwh2/sprite-stacking,1499,125,HTML,2026-11-20,"Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi."
-83,finktheartist/sakuga-vfx,1474,148,HTML,2026-11-15,"Twelve ordinary UI controls that react like anime. One file each, no dependencies."
-84,linjiejim/ohmwork,1447,137,TypeScript,2026-11-24,交互式电子电路学堂：用可以动手拨弄的仿真学电路
-85,Moh4696/cinematic-skill,1445,238,Python,2026-11-09,Agent skill for narrated cinematic films built entirely from code.
-86,imnotsharingmyname/pcportastrobot,1432,70,C#,2026-11-08,
-87,CallMeGuLab/dsh-purge-safe,1418,602,JavaScript,2026-11-07,正版dsh-purge  DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐
-88,xmz28/CarWithin,1404,233,Swift,2026-11-14,在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。
-89,Th0rgal/satmux,1391,66,Python,2026-11-07,Accelerate high-latency GEO inflight Wi-Fi via warm BBR TCP multiplexing + 1-RTT Ground-TLS + zlib (zero dependencies)
-90,Wow-CaiCai/Coda,1380,101,Swift,2026-11-10,好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。
-91,zheznanohana/nekodrop,1380,100,C++,2026-11-17,"用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac"
-92,serveroshq/panel,1342,135,PHP,2026-11-09,The open source ServerOS panel: one place to run the Linux servers you already own.
-93,21stware/bowel,1336,67,Go,2026-11-07,"Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server."
-94,wesmar/wsa-next,1325,67,C++,2026-11-22,"WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C++23 installer, Bluetooth, Windows Hello fingerprint, SIM/SMS/MMS, root via Windows Hello or optional Magisk, Vulkan 1.2, keymapper, ARM64 ndk_translation. Free, MIT, Certum-signed."
-95,huggingface/pybot,1302,152,Python,2026-11-12,"PyBot: a chatbot written in pure Python by a swarm of agents. No weights, no training, just rules."
-96,lsernau/grh-lean,1302,160,Lean,2026-11-25,A short Lean 4 proof of the Generalized Riemann Hypothesis
-97,Forward-Future/scarlet,1299,134,TypeScript,2026-11-13,Scarlet is an AI video editor for macOS and Windows.
-98,Dodaios/ste80-humanizer,1289,93,Python,2026-11-09,"STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared."
-99,DEEIX-AI/cpui,1289,70,Rust,2026-11-28,"Native desktop apps in Rust, rendered on the CPU."
-100,scottsturrock/mate-wayland-desktop,1284,4,Shell,2026-11-16,"MATE Wayland Desktop: the MATE desktop on Wayland with labwc, on an Ubuntu 26.04 base. Sources and build system."
+1,erkamyaman/rust-anything,14716,1252,Rust,2026-11-16,"Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift."
+2,wrong-nebula/forma,11353,917,Rust,2026-12-02,"A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+3,huami1314/GestaltX,9387,2800,Swift,2026-11-09,"An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups."
+4,4lwayz/portwatch-vi,8691,259,JavaScript,2026-11-21,"Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily."
+5,Hut-hzf/ung220z-tool,7489,1605,Python,2026-11-15,ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。
+6,nvdriver/nvdriver,7355,942,Rust,2026-11-27,
+7,EL4CTEO/fast-anything,6826,536,Rust,2026-11-21,"Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R."
+8,pithings/unkernel,6651,516,TypeScript,2026-11-12,"A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second."
+9,krisgfx9/Wireless-Device-Battery-Monitor,6441,548,C++,2026-11-16,"Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices."
+10,alesha-pro/llm.asm,6413,941,Assembly,2026-11-25,"Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload)."
+11,simplexai-labs/linger,6300,559,TypeScript,2026-11-10,"Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own."
+12,larpcity/larp,6070,1120,HLSL,2026-12-05,"larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
+13,Eynnzerr/TelemetryCleaner,6023,381,Kotlin,2026-11-11,基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块
+14,nexu-io/opengame,5846,892,TypeScript,2026-11-25,"The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
+15,AFK-surf/xnulinux,5831,348,C,2026-11-20,XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)
+16,deepseek-ai/chat-demo,5678,1396,TypeScript,2026-11-12,Chat Demo
+17,XinaTian/MROffice,5090,287,TypeScript,2026-11-10,"MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Claude, ChatGPT, Codex."
+18,Reukix/Reloc,4993,1465,Swift,2026-11-25,iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)
+19,WhiteBr1ck/agy-powertools,4974,248,JavaScript,2026-11-16,Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板
+20,ZiChuanLan/freebie-radar,4864,622,TypeScript,2026-11-12,白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送
+21,DeadInternetStudios/100x-engineer-skill,4855,446,JavaScript,2026-11-23,"100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code"
+22,gary23w/f-ck_data_brokers,4846,446,Python,2026-11-26,"f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
+23,RMvdesi/obsidian-prism,4788,226,JavaScript,2026-11-17,"Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)"
+24,jhaizhou-ops/S2Arm,4597,725,C#,2026-11-08,"Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。"
+25,mxhm11cr/WSM,4513,286,C++,2026-12-02,"Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
+26,INK-Q/agy-fast,4388,222,TypeScript,2026-11-19,"Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs."
+27,Koimsurai/Arke,4370,217,Rust,2026-11-08,"A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI."
+28,FrigadeHQ/yogurt,4281,410,TypeScript,2026-11-10,"Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies."
+29,pierridotite/mobile-agent-testers,3869,440,Python,2026-11-16,"20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs"
+30,microsoft/FreeHand,3659,262,Python,2026-11-17,"Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran."
+31,opensetlabs/openset-llm,3545,396,Python,2026-11-13,"Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server."
+32,xikhar/papercraft,3469,308,JavaScript,2026-11-21,"Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style"
+33,baidu/Unlimited-SVG,3455,262,Python,2026-11-25,Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything
+34,HolyArrs/HolyArrs,3442,233,Go,2026-11-09,"One self-hosted app for your shows, movies and music."
+35,iamajmeena/neonclipping,3356,240,Python,2026-11-19,"Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM)."
+36,apex-compute/ANR,3303,78,C++,2026-11-11,Apex Neural Rendering (ANR) by Apex Compute
+37,Kianuni/Erosion-CN,3271,533,Swift,2026-11-10,"iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)"
+38,sybil-solutions/inference-optimisation-skill,3265,314,Python,2026-11-16,"Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization"
+39,Immortal-Protocols/lastbook,3244,415,Python,2026-11-12,"Offline knowledge AI, maps and videos for survival and rebuilding"
+40,Noniv/abyssal-garden,3225,475,JavaScript,2026-11-12,"A dreamy underwater world you can swim through in your browser: swaying kelp forests, sunbeams, a sunken ship and manta rays. Everything is generated by code with WebGPU (no images, models or sound files), all in a single 97 KB HTML file."
+41,erkamyaman/unslop-anything,3198,285,JavaScript,2026-11-09,"Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites."
+42,qianyiai/KuroCat,3005,386,TypeScript,2026-11-21,KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)
+43,Lemxy/WinRust,2867,173,Rust,2026-11-17,"Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe."
+44,CzzzzzzJ/mdldm-maitian,2782,668,JavaScript,2026-11-14,麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏
+45,Nwflower/Reims-Go,2752,232,Go,2026-11-28,Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机
+46,openai/mcpfs,2592,141,Rust,2026-12-01,MCP Filesystem Tools
+47,igawa6/peanuts-native,2493,282,C,2026-11-12,
+48,beautifulrem/tdl-next,2428,53,Rust,2026-11-26,"A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI."
+49,Avaneesh-Inamdar/Stream-Tube-Desktop,2360,247,Rust,2026-11-22,"Native YouTube client for Windows, Linux and Android, with SponsorBlock, DeArrow and Return YouTube Dislike built in. No ads, no tracking."
+50,margbug01/MyDouyin,2349,222,Go,2026-11-15,开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client
+51,isaac-btw/AmericasLauncher,2282,173,C#,2026-11-25,"A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in."
+52,HybridRobotics/supermimic,2266,196,Python,2026-11-10,Humanoid whole-body motion tracking with one differentiable world model.
+53,os6/nospeaker,2254,146,Swift,2026-11-22,make your macbook's trackpad talk using its haptic motor
+54,haziqahmedqasmi/PeakCut,2246,662,Python,2026-11-14,"AI clipping for long videos and live streams: captioned 9:16 clips for Shorts, Reels and TikTok. Self-hosted with your own AI key, or the full version at peakcut.live."
+55,lobomfz/VIctory-xmem,2241,537,Rust,2026-11-28,
+56,agentes-chat/agentes-chat,2229,467,TypeScript,2026-11-09,"Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0."
+57,ybblab/Jiumi,2214,97,Kotlin,2026-11-13,揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.
+58,nihui/h3-ncnn-vulkan,2204,241,C++,2026-11-19,"ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references"
+59,robbietilton/Editroom,2120,291,Swift,2026-11-16,Fast and powerful video editing for Mac
+60,adriadam10/mkw-recomp,2090,167,C,2026-11-09,Static recompilation of Mario Kart World (Nintendo Switch 2) to a native PC program
+61,sol1560/Captae,2088,263,Rust,2026-11-26,"Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
+62,zheznanohana/nekodrop,2063,144,C#,2026-11-17,"用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac"
+63,fengyiqicoder/awesome-fable-5.2,2061,123,,2026-11-10,"Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 286 live works (every link checked) + 165 video demos, each with a GIF preview and creator credit. Updated daily."
+64,clipy-recorder/clipy,2045,4296,Rust,2026-11-22,"Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots."
+65,tyr0nsur/Darner,1991,243,HLSL,2026-11-25,Darner: an emulator for Xbox Series X|S games on Windows PCs. Mirror synced every minute. Please report issues and submit PRs to the official repository.
+66,joshpuckett/allo,1898,47,Python,2026-11-15,"Allo is your friendly neighborhood typeface, free and open source"
+67,zephyr4123/snug,1857,154,Swift,2026-11-13,"让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控、RustDesk（自建服务器）与向日葵（官方适配版）：每台设备专属屏幕，画面铺满无黑边；触摸、桌面两种模式；原生触屏手势，App 资源库。Make your remote Mac native on any device. Works with UU Remote, CrossDesk, AskLink, RustDesk (self-hosted) and Sunlogin (official port): a dedicated screen per device, touch and desktop modes, native touch gestures and an App Library."
+68,omonkeyz/xbox-emulator,1833,117,Rust,2026-11-21,Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)
+69,ibelick/skills,1833,71,Markdown,2026-11-30,Making things with agents.
+70,deterministic-machines/deslop-please,1740,102,Rust,2026-11-22,Bring (back) sanity to your code
+71,leanprover-community/riemann-hypothesis,1730,589,Lean,2026-11-20,"Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community."
+72,luka0x12/Lyra,1729,194,Python,2026-12-02,"A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
+73,laravel/go,1722,67,TypeScript,2026-11-10,Laravel Go is a full-stack web framework for ambitious applications.
+74,zortos293/XSEmu,1656,132,Rust,2026-11-23,"Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL."
+75,danielwh2/sprite-stacking,1605,135,HTML,2026-11-20,"Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi."
+76,ferloom/Wireless-Device-Battery-Monitor,1590,144,Rust,2026-11-22,BatteryHub - Rewritten in Rust
+77,kolbicz/WQFiles,1586,123,Objective-C,2026-11-09,"File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)"
+78,siliconjungle/shapeshift-labs-ink-studio,1579,121,JavaScript,2026-11-16,"Sculpting, animation and simulation toolkit for pixel-art Gaussian splats"
+79,okimesem1983/blender-ai-mcp-addon,1577,4,,2026-12-04,"AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration."
+80,JDhruv14/line-art-animation,1552,209,TypeScript,2026-11-10,"A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle."
+81,wesmar/wsa-next,1522,79,C++,2026-11-22,"WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C++23 installer, Bluetooth, Windows Hello fingerprint, SIM/SMS/MMS, root via Windows Hello or optional Magisk, Vulkan 1.2, keymapper, ARM64 ndk_translation. Free, MIT, Certum-signed."
+82,linjiejim/ohmwork,1500,142,TypeScript,2026-11-24,交互式电子电路学堂：用可以动手拨弄的仿真学电路
+83,finktheartist/sakuga-vfx,1490,149,HTML,2026-11-15,"Twelve ordinary UI controls that react like anime. One file each, no dependencies."
+84,Moh4696/cinematic-skill,1481,245,Python,2026-11-09,Agent skill for narrated cinematic films built entirely from code.
+85,DEEIX-AI/cpui,1476,82,Rust,2026-11-28,"Native desktop apps in Rust, rendered on the CPU."
+86,Wow-CaiCai/Coda,1471,107,Swift,2026-11-10,好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。
+87,xmz28/CarWithin,1464,243,Swift,2026-11-14,在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。
+88,imnotsharingmyname/pcportastrobot,1440,71,C#,2026-11-08,
+89,serveroshq/panel,1357,136,PHP,2026-11-09,The open source ServerOS panel: one place to run the Linux servers you already own.
+90,rokartur/vsrustium,1350,78,Rust,2026-11-25,"Visual Studio Code, rebuilt in Rust"
+91,Dodaios/ste80-humanizer,1340,94,Python,2026-11-09,"STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared."
+92,AgenticOrgLab/ExecOrchestra,1333,20,Python,2026-11-12,Heterogeneous Resource Routing and Orchestration
+93,Forward-Future/scarlet,1330,133,TypeScript,2026-11-13,Scarlet is an AI video editor for macOS and Windows.
+94,sybil-solutions/skill-distill,1321,127,Python,2026-11-21,Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task
+95,gokayfem/glsl-studies,1314,132,GLSL,2026-11-27,"454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview."
+96,huggingface/pybot,1312,152,Python,2026-11-12,"PyBot: a chatbot written in pure Python by a swarm of agents. No weights, no training, just rules."
+97,lsernau/grh-lean,1310,163,Lean,2026-11-25,A short Lean 4 proof of the Generalized Riemann Hypothesis
+98,ThreatDefence/agentic-attack-detections,1309,283,Python,2026-11-20,"Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1."
+99,paipiange/uncensored-nsfw-ai-zh,1292,264,HTML,2026-12-01,无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）
+100,mankidev/antialgorithm,1283,79,Python,2026-11-14,"Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI."
