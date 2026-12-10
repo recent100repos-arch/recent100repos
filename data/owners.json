@@ -1170,5 +1170,41 @@
  "sai2fast": {
   "x": null,
   "checked": "2026-12-09"
+ },
+ "RitOnchain": {
+  "x": "RitOnchain",
+  "checked": "2026-12-10"
+ },
+ "google": {
+  "x": "GoogleOSS",
+  "checked": "2026-12-10"
+ },
+ "Covex-Code": {
+  "x": null,
+  "checked": "2026-12-10"
+ },
+ "tiann": {
+  "x": "weishu1024",
+  "checked": "2026-12-10"
+ },
+ "QwinkleTee": {
+  "x": null,
+  "checked": "2026-12-10"
+ },
+ "atomsprout": {
+  "x": null,
+  "checked": "2026-12-10"
+ },
+ "liebridunin1973": {
+  "x": null,
+  "checked": "2026-12-10"
+ },
+ "datawhalechina": {
+  "x": null,
+  "checked": "2026-12-10"
+ },
+ "higurashi-ai": {
+  "x": "HigurashiAI",
+  "checked": "2026-12-10"
  }
 }
