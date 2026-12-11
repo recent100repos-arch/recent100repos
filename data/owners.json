@@ -1206,5 +1206,33 @@
  "higurashi-ai": {
   "x": "HigurashiAI",
   "checked": "2026-12-10"
+ },
+ "BaaRai": {
+  "x": "racem_m3lm",
+  "checked": "2026-12-11"
+ },
+ "51bodila": {
+  "x": null,
+  "checked": "2026-12-11"
+ },
+ "Misakago": {
+  "x": "misakagogogo",
+  "checked": "2026-12-11"
+ },
+ "QwenLM": {
+  "x": "Alibaba_Qwen",
+  "checked": "2026-12-11"
+ },
+ "Dgkncn": {
+  "x": "zixunclub",
+  "checked": "2026-12-11"
+ },
+ "NebuSec": {
+  "x": "nebusecurity",
+  "checked": "2026-12-11"
+ },
+ "krezio": {
+  "x": null,
+  "checked": "2026-12-11"
  }
 }
