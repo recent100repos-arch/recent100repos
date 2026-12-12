@@ -1234,5 +1234,37 @@
  "krezio": {
   "x": null,
   "checked": "2026-12-11"
+ },
+ "mksglu": {
+  "x": "mksglu",
+  "checked": "2026-12-12"
+ },
+ "skuza-oss": {
+  "x": "skuza_dev",
+  "checked": "2026-12-12"
+ },
+ "anshpay": {
+  "x": "anshpay",
+  "checked": "2026-12-12"
+ },
+ "mrnote-ai": {
+  "x": null,
+  "checked": "2026-12-12"
+ },
+ "freedns-my": {
+  "x": null,
+  "checked": "2026-12-12"
+ },
+ "shengshu-ai": {
+  "x": null,
+  "checked": "2026-12-12"
+ },
+ "facebookresearch": {
+  "x": null,
+  "checked": "2026-12-12"
+ },
+ "EchoStretch": {
+  "x": "StretchEcho",
+  "checked": "2026-12-12"
  }
 }
