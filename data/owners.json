@@ -1266,5 +1266,17 @@
  "EchoStretch": {
   "x": "StretchEcho",
   "checked": "2026-12-12"
+ },
+ "Aditya1404Sal": {
+  "x": "AdiTechSavvy",
+  "checked": "2026-12-13"
+ },
+ "BilibiliSponsorBlock": {
+  "x": null,
+  "checked": "2026-12-13"
+ },
+ "sunbird-tools": {
+  "x": null,
+  "checked": "2026-12-13"
  }
 }
