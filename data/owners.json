@@ -1,4 +1,8 @@
 {
+ "1276486": {
+  "x": null,
+  "checked": "2026-12-16"
+ },
  "morluto": {
   "x": null,
   "checked": "2026-11-28"
@@ -1290,5 +1294,49 @@
  "petergpt": {
   "x": null,
   "checked": "2026-12-15"
+ },
+ "KnowifyLab": {
+  "x": "Knowifylab",
+  "checked": "2026-12-16"
+ },
+ "walidboulanouar": {
+  "x": "WalidBou07",
+  "checked": "2026-12-16"
+ },
+ "doorlessai": {
+  "x": "AveryRunsAI",
+  "checked": "2026-12-16"
+ },
+ "infinitary-labs": {
+  "x": "getinfinitary",
+  "checked": "2026-12-16"
+ },
+ "scrolltide": {
+  "x": "himanshubuildss",
+  "checked": "2026-12-16"
+ },
+ "GS-ZeroHook": {
+  "x": null,
+  "checked": "2026-12-16"
+ },
+ "warpdotdev": {
+  "x": null,
+  "checked": "2026-12-16"
+ },
+ "wespreadjam": {
+  "x": "wespreadjam",
+  "checked": "2026-12-16"
+ },
+ "ZiZc3": {
+  "x": null,
+  "checked": "2026-12-16"
+ },
+ "RX-003": {
+  "x": null,
+  "checked": "2026-12-16"
+ },
+ "NVlabs": {
+  "x": null,
+  "checked": "2026-12-16"
  }
 }
