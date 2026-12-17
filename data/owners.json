@@ -1338,5 +1338,33 @@
  "NVlabs": {
   "x": null,
   "checked": "2026-12-16"
+ },
+ "KnifeLemon": {
+  "x": null,
+  "checked": "2026-12-17"
+ },
+ "saadkamal": {
+  "x": null,
+  "checked": "2026-12-17"
+ },
+ "PopostAI": {
+  "x": "Popostai",
+  "checked": "2026-12-17"
+ },
+ "lostfnm": {
+  "x": "lost_fnm",
+  "checked": "2026-12-17"
+ },
+ "future-agi": {
+  "x": "futureagi_",
+  "checked": "2026-12-17"
+ },
+ "Taku-OS": {
+  "x": null,
+  "checked": "2026-12-17"
+ },
+ "Rover1218": {
+  "x": "Rover",
+  "checked": "2026-12-17"
  }
 }
