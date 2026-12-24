@@ -1,101 +1,101 @@
 rank,repo,stars,forks,language,created_at,description
-1,morluto/rea,507952,121074,TypeScript,2026-04-14,"Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
-2,mattpocock/skills,355506,30108,Shell,2026-02-03,Skills for Real Engineers. Straight from my .agents directory.
-3,affaan-m/ECC,326915,47712,JavaScript,2026-01-18,"The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
-4,deepseek-ai/deepseek-harness,298860,37680,TypeScript,2026-08-13,DeepSeek Harness: Everything is a Plugin.
-5,multica-ai/andrej-karpathy-skills,242703,24165,,2026-01-27,"A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls."
-6,DietrichGebert/ponytail,218375,12907,JavaScript,2026-06-12,Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-7,stablyai/orca,205160,13310,TypeScript,2026-03-17,"Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
-8,ultraworkers/claw-code,194169,106492,Rust,2026-03-31,"An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention."
-9,Graphify-Labs/graphify,164047,15854,Python,2026-04-03,"Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store."
-10,garrytan/gstack,145446,21501,TypeScript,2026-03-11,"Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents."
-11,VoltAgent/awesome-design-md,144450,15508,,2026-03-31,A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-12,debpalash/VoiceStudio,134208,15058,Python,2026-04-09,"VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
-13,Leonxlnx/taste-skill,132485,9015,JavaScript,2026-02-19,"Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages"
-14,JuliusBrussee/caveman,128276,7522,Go,2026-04-04,"why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable."
-15,addyosmani/agent-skills,126307,13134,JavaScript,2026-02-15,Production-grade engineering skills for AI coding agents.
-16,paperclipai/paperclip,123768,20668,TypeScript,2026-03-02,The open-source app everyone uses to manage agents at work
-17,Panniantong/Agent-Reach,123005,11185,Python,2026-02-24,"Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
-18,tt-a1i/archify,113434,7815,JavaScript,2026-04-15,"Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more."
-19,nexu-io/open-design,113141,12661,TypeScript,2026-04-28,"The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace."
-20,heygen-com/hyperframes,112235,10545,TypeScript,2026-03-10,"Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen."
-21,pingdotgg/t3code,108895,18078,TypeScript,2026-02-08,"The best way to control Claude Code, Codex and more from any computer or phone"
-22,karpathy/autoresearch,102764,14015,Python,2026-03-06,AI agents running research on single-GPU nanochat training automatically
-23,Ebony-Vinyl/dsh-our-free-model,100944,2951,JavaScript,2026-09-24,无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择
-24,KnowifyLab/Understand-Anything,97403,8267,TypeScript,2026-03-15,"Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more."
-25,odysseus-dev/odysseus,96528,2142,Python,2026-05-31,Self-hosted AI workspace. 
-26,koala73/worldmonitor,96045,14700,TypeScript,2026-01-08,"Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
-27,cheaper-inference/OmniRoute,95728,15310,TypeScript,2026-02-13,"~11.8B free tokens a month. 540 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot."
-28,rtk-ai/rtk,90822,5906,Rust,2026-01-22,"CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies"
-29,OpenMontageInc/OpenMontage,90465,12389,Python,2026-03-29,"Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering."
-30,career-ops-hq/career-ops,90121,16313,JavaScript,2026-04-04,"Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs."
-31,cloudflare/security-audit-skill,89680,6181,JavaScript,2026-06-18,"A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
-32,mvanhorn/last30days-skill,86834,7736,Python,2026-01-23,"The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
-33,storytold/photocraft,85592,14827,Rust,2026-09-30,PhotoCraft: An open-source photo editor written from scratch in pure Rust
-34,rohitg00/ai-engineering-from-scratch,83920,15170,Python,2026-03-18,Learn AI Engineering! Learn it. Build it. Ship it for others.
-35,cathrynlavery/diagram-design,83627,5655,HTML,2026-04-16,"Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
-36,blader/humanizer,83612,6672,Python,2026-01-18,Agent skill that removes signs of AI-generated writing from text
-37,headroomlabs-ai/headroom,82477,6554,Python,2026-01-07,"Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server."
-38,Alishahryar1/free-claude-code,81621,12558,Python,2026-01-28,"Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
-39,colbymchenry/codegraph,80880,5397,TypeScript,2026-01-18,"Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local"
-40,eternity4719/HowToLiveBetter,79908,7085,HTML,2026-09-07,高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。
-41,ZhuLinsen/daily_stock_analysis,78551,60341,Python,2026-01-10,"LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs."
-42,ai-job-search-dev/ai-job-search,76840,24166,Python,2026-03-18,"The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it."
-43,HKUDS/CLI-Anything,75375,6810,Python,2026-03-08,"""CLI-Anything: Making ALL Software Agent-Native"" -- CLI-Hub: https://clianything.cc/"
-44,Nutlope/hallmark,72133,4191,CSS,2026-04-27,"Anti-AI-slop design skill for Claude Code, Cursor, and Codex."
-45,ccch1mneyyy/dsh-Go,70500,2649,Dart,2026-10-25,dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
-46,bilawalsidhu/gods-eye-view,70008,13957,JavaScript,2026-06-22,"God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai"
-47,HKUDS/DeepTutor,68794,8346,Python,2025-12-28,DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info
-48,tashfeenahmed/freellmapi,68188,10412,TypeScript,2026-04-21,"10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only."
-49,Niko1221/Strata,67941,7609,C++,2026-09-24,"Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
-50,coreyhaines31/marketingskills,67863,10176,JavaScript,2026-01-15,"Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering."
-51,ayghri/i-have-adhd,67473,3981,Python,2026-05-13,A skill to stop your coding agent from burying the answer. ADHD-friendly output.
-52,emilkowalski/skills,67462,4114,Markdown,2026-03-16,Skills for Designers and Engineers.
-53,Gathin23/cleanyourtv,66108,8815,Python,2026-10-17,Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
-54,boykopovar/AnyPS5,63998,6216,C++,2026-08-03,Tool for automatic PS5 executables porting to Linux and Windows
-55,jamiepine/voicebox,63464,8076,Python,2026-01-25,"The open-source AI voice studio. Clone, dictate, create."
-56,Imbad0202/academic-research-skills,61513,4670,Python,2026-02-26,Academic Research Skills for Claude Code: research → write → review → revise → finalize
-57,multica-ai/multica,61370,8058,Go,2026-01-13,"The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable."
-58,MemPalace/mempalace,61090,7698,Python,2026-04-05,The best-benchmarked open-source AI memory system. And it's free.
-59,alibaba/open-code-review,60034,4655,Go,2026-05-18,"Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
-60,obsidianmd/obsidian-skills,59658,4136,Shell,2026-01-02,"Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."
-61,Yuan1z0825/nature-skills,57948,2961,Python,2026-04-24,符合nature论文学术表达和科研绘图的Skill
-62,JustVugg/colibri,57445,6924,C,2026-07-01,"A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own."
-63,vercel-labs/agent-browser,56707,3907,Rust,2026-01-11,Browser automation CLI for AI agents
-64,herdrdev/herdr,56218,4527,Rust,2026-03-27,the runtime your coding agents live on
-65,storytold/craft-anything,55017,10773,Rust,2026-10-31,"Craft Anything: understand how any software works, and craft your own."
-66,VoltAgent/awesome-openclaw-skills,54404,5110,,2026-01-25,"A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry, and organized by category. 🦞"
-67,sickn33/agentic-awesome-skills,54237,7776,Python,2026-01-14,"3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
-68,yetone/magpie,51363,4883,Go,2026-09-23,"Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over."
-69,chenglou/pretext,51231,2747,TypeScript,2026-03-07,"Fast, accurate & comprehensive text measurement & layout"
-70,HKUDS/nanobot,50936,8842,Python,2026-02-01,Your lightweight open-source personal agent.
-71,DeusData/codebase-memory-mcp,50282,4180,C,2026-02-24,"Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection."
-72,BaaRai/ARTEX,49874,17987,Go,2026-10-08,"ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
-73,THU-MAIC/OpenMAIC,48774,7464,TypeScript,2026-03-11,"Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click"
-74,ifixai-ai/iFixAi,47371,1855,Python,2026-04-27,"Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the agent doing what is supposed to do? With iFixAi you can have this answer in less than 120 seconds."
-75,zhaoxuya520/reverse-skill,46718,7044,PowerShell,2026-05-13,"Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端"
-76,vercel-labs/skills,44719,4054,TypeScript,2026-01-14,The open agent skills tool - npx skills
-77,Donchitos/Claude-Code-Game-Studios,44080,5861,Shell,2026-02-12,"Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy."
-78,volcengine/OpenViking,43978,3753,Python,2026-01-05,"Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills."
-79,mksglu/context-mode,43949,2891,JavaScript,2026-02-23,"Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
-80,tinyhumansai/openhuman,43287,4251,Rust,2026-02-18,"The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS."
-81,h4ckf0r0day/obscura,42637,3473,Rust,2026-04-13,The headless browser for AI agents and web scraping
-82,HKUDS/Vibe-Trading,42477,6757,Python,2026-04-01,"""Vibe-Trading: Your Personal Trading Agent"""
-83,anthropics/financial-services,42166,5933,Python,2026-02-23,
-84,AlexsJones/llmfit,41841,2760,Rust,2026-02-15,Hundreds of models & providers. One command to find what runs on your hardware.
-85,can1357/oh-my-pi,41818,5009,TypeScript,2025-12-31,⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
-86,JCodesMore/ai-website-cloner-template,41418,6073,TypeScript,2026-03-13,Clone any website with one command using AI coding agents
-87,Yeachan-Heo/oh-my-claudecode,41414,3684,TypeScript,2026-01-09,Teams-first Multi-agent orchestration for Claude Code
-88,codewhale-hq/Codewhale,41312,3607,Rust,2026-01-19,"Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts."
-89,alchaincyf/nuwa-skill,41018,5141,Python,2026-04-05,你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.
-90,virgiliojr94/book-to-skill,40736,4387,Python,2026-05-01,"Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents."
-91,elementalsouls/Claude-BugHunter,40415,3515,Python,2026-05-05,"A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
-92,walidboulanouar/freefall,40299,6749,Python,2026-12-15,"The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
-93,vorssaint/vorssaint-utils,39722,2221,Swift,2026-06-12,Free and open-source macOS menu bar toolkit.
-94,webadderallorg/Recordly,38788,3234,TypeScript,2026-03-12,Create polished demo videos without editing skills. Mac/Windows/Linux
-95,agentscope-ai/QwenPaw,38671,3381,Python,2026-02-24,"Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities."
-96,KnifeLemon/Filee,38618,2187,C#,2026-09-29,"Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.."
-97,anthropics/knowledge-work-plugins,38549,4359,Python,2026-01-23,Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork
-98,block/buzz,38203,4978,Rust,2026-03-06,A hive mind communication platform
-99,anywhere-labs/dsh-desktop,38105,1713,TypeScript,2026-08-13,为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。
-100,mukul975/Anthropic-Cybersecurity-Skills,38016,4683,Python,2026-02-25,"817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0"
+1,morluto/rea,508995,121204,TypeScript,2026-04-14,"Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
+2,mattpocock/skills,356270,30171,Shell,2026-02-03,Skills for Real Engineers. Straight from my .agents directory.
+3,affaan-m/ECC,327516,47779,JavaScript,2026-01-18,"The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
+4,deepseek-ai/deepseek-harness,299342,37729,TypeScript,2026-08-13,DeepSeek Harness: Everything is a Plugin.
+5,multica-ai/andrej-karpathy-skills,242898,24180,,2026-01-27,"A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls."
+6,DietrichGebert/ponytail,218878,12950,JavaScript,2026-06-12,Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+7,stablyai/orca,208053,13505,TypeScript,2026-03-17,"Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+8,ultraworkers/claw-code,194138,106463,Rust,2026-03-31,"An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention."
+9,Graphify-Labs/graphify,164388,15886,Python,2026-04-03,"Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store."
+10,garrytan/gstack,145569,21509,TypeScript,2026-03-11,"Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents."
+11,VoltAgent/awesome-design-md,145132,15556,,2026-03-31,A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+12,debpalash/VoiceStudio,134754,15110,Python,2026-04-09,"VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
+13,Leonxlnx/taste-skill,132941,9039,JavaScript,2026-02-19,"Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages"
+14,JuliusBrussee/caveman,128451,7523,Go,2026-04-04,"why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable."
+15,addyosmani/agent-skills,126502,13162,JavaScript,2026-02-15,Production-grade engineering skills for AI coding agents.
+16,paperclipai/paperclip,123973,20704,TypeScript,2026-03-02,The open-source app everyone uses to manage agents at work
+17,Panniantong/Agent-Reach,123226,11203,Python,2026-02-24,"Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
+18,tt-a1i/archify,113721,7817,JavaScript,2026-04-15,"Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more."
+19,nexu-io/open-design,113292,12673,TypeScript,2026-04-28,"The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace."
+20,heygen-com/hyperframes,112930,10628,TypeScript,2026-03-10,"Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen."
+21,pingdotgg/t3code,109937,18213,TypeScript,2026-02-08,"The best way to control Claude Code, Codex and more from any computer or phone"
+22,karpathy/autoresearch,102825,14021,Python,2026-03-06,AI agents running research on single-GPU nanochat training automatically
+23,Ebony-Vinyl/dsh-our-free-model,101283,2962,JavaScript,2026-09-24,无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择
+24,KnowifyLab/Understand-Anything,97488,8268,TypeScript,2026-03-15,"Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more."
+25,odysseus-dev/odysseus,96543,2144,Python,2026-05-31,Self-hosted AI workspace. 
+26,koala73/worldmonitor,96106,14717,TypeScript,2026-01-08,"Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+27,cheaper-inference/OmniRoute,95947,15350,TypeScript,2026-02-13,"~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot."
+28,rtk-ai/rtk,90953,5917,Rust,2026-01-22,"CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies"
+29,OpenMontageInc/OpenMontage,90682,12412,Python,2026-03-29,"Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering."
+30,career-ops-hq/career-ops,90306,16339,JavaScript,2026-04-04,"Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs."
+31,cloudflare/security-audit-skill,89889,6199,JavaScript,2026-06-18,"A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
+32,mvanhorn/last30days-skill,87118,7757,Python,2026-01-23,"The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
+33,storytold/photocraft,85734,14839,Rust,2026-09-30,PhotoCraft: An open-source photo editor written from scratch in pure Rust
+34,rohitg00/ai-engineering-from-scratch,84004,15184,Python,2026-03-18,Learn AI Engineering! Learn it. Build it. Ship it for others.
+35,blader/humanizer,83927,6697,Python,2026-01-18,Agent skill that removes signs of AI-generated writing from text
+36,cathrynlavery/diagram-design,83799,5669,HTML,2026-04-16,"Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
+37,headroomlabs-ai/headroom,82516,6557,Python,2026-01-07,"Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server."
+38,Alishahryar1/free-claude-code,81765,12578,Python,2026-01-28,"Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
+39,colbymchenry/codegraph,80983,5408,TypeScript,2026-01-18,"Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local"
+40,eternity4719/HowToLiveBetter,79977,7087,HTML,2026-09-07,高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。
+41,ZhuLinsen/daily_stock_analysis,78647,60372,Python,2026-01-10,"LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs."
+42,ai-job-search-dev/ai-job-search,76963,24184,Python,2026-03-18,"The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it."
+43,HKUDS/CLI-Anything,75596,6827,Python,2026-03-08,"""CLI-Anything: Making ALL Software Agent-Native"" -- CLI-Hub: https://clianything.cc/"
+44,Nutlope/hallmark,72364,4206,CSS,2026-04-27,"Anti-AI-slop design skill for Claude Code, Cursor, and Codex."
+45,ccch1mneyyy/dsh-Go,72050,2784,Dart,2026-10-25,dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+46,bilawalsidhu/gods-eye-view,70073,13975,JavaScript,2026-06-22,"God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai"
+47,HKUDS/DeepTutor,68926,8359,Python,2025-12-28,DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info
+48,Niko1221/Strata,68440,7684,C++,2026-09-24,"Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+49,tashfeenahmed/freellmapi,68435,10473,TypeScript,2026-04-21,"10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only."
+50,coreyhaines31/marketingskills,68135,10208,JavaScript,2026-01-15,"Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering."
+51,emilkowalski/skills,67734,4132,Markdown,2026-03-16,Skills for Designers and Engineers.
+52,ayghri/i-have-adhd,67591,3992,Python,2026-05-13,A skill to stop your coding agent from burying the answer. ADHD-friendly output.
+53,Gathin23/cleanyourtv,66329,8845,Python,2026-10-17,Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
+54,boykopovar/AnyPS5,64014,6216,C++,2026-08-03,Tool for automatic PS5 executables porting to Linux and Windows
+55,jamiepine/voicebox,63551,8083,Python,2026-01-25,"The open-source AI voice studio. Clone, dictate, create."
+56,Imbad0202/academic-research-skills,61617,4676,Python,2026-02-26,Academic Research Skills for Claude Code: research → write → review → revise → finalize
+57,multica-ai/multica,61532,8076,Go,2026-01-13,"The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable."
+58,MemPalace/mempalace,61120,7707,Python,2026-04-05,The best-benchmarked open-source AI memory system. And it's free.
+59,alibaba/open-code-review,60411,4681,Go,2026-05-18,"Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
+60,obsidianmd/obsidian-skills,59749,4144,Shell,2026-01-02,"Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."
+61,Yuan1z0825/nature-skills,58068,2966,Python,2026-04-24,符合nature论文学术表达和科研绘图的Skill
+62,JustVugg/colibri,57528,6930,C,2026-07-01,"A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own."
+63,vercel-labs/agent-browser,56753,3918,Rust,2026-01-11,Browser automation CLI for AI agents
+64,herdrdev/herdr,56279,4531,Rust,2026-03-27,the runtime your coding agents live on
+65,storytold/craft-anything,55320,10817,Rust,2026-10-31,"Craft Anything: understand how any software works, and craft your own."
+66,sickn33/agentic-awesome-skills,54713,7820,Python,2026-01-14,"3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+67,VoltAgent/awesome-openclaw-skills,54420,5112,,2026-01-25,"A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry, and organized by category. 🦞"
+68,yetone/magpie,51655,4920,Go,2026-09-23,"Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over."
+69,chenglou/pretext,51237,2747,TypeScript,2026-03-07,"Fast, accurate & comprehensive text measurement & layout"
+70,HKUDS/nanobot,50954,8847,Python,2026-02-01,Your lightweight open-source personal agent.
+71,BaaRai/ARTEX,50874,18328,Go,2026-10-08,"ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+72,DeusData/codebase-memory-mcp,50321,4179,C,2026-02-24,"Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection."
+73,THU-MAIC/OpenMAIC,48946,7492,TypeScript,2026-03-11,"Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click"
+74,ifixai-ai/iFixAi,47361,1855,Python,2026-04-27,"Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the agent doing what is supposed to do? With iFixAi you can have this answer in less than 120 seconds."
+75,zhaoxuya520/reverse-skill,46737,7042,PowerShell,2026-05-13,"Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端"
+76,vercel-labs/skills,44852,4067,TypeScript,2026-01-14,The open agent skills tool - npx skills
+77,Donchitos/Claude-Code-Game-Studios,44225,5873,Shell,2026-02-12,"Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy."
+78,mksglu/context-mode,44161,2910,JavaScript,2026-02-23,"Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+79,volcengine/OpenViking,44029,3754,Python,2026-01-05,"Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills."
+80,tinyhumansai/openhuman,43303,4251,Rust,2026-02-18,"The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS."
+81,HKUDS/Vibe-Trading,43163,6798,Python,2026-04-01,"""Vibe-Trading: Your Personal Trading Agent"""
+82,h4ckf0r0day/obscura,42999,3502,Rust,2026-04-13,The headless browser for AI agents and web scraping
+83,anthropics/financial-services,42199,5942,Python,2026-02-23,
+84,AlexsJones/llmfit,41884,2766,Rust,2026-02-15,Hundreds of models & providers. One command to find what runs on your hardware.
+85,can1357/oh-my-pi,41879,5022,TypeScript,2025-12-31,⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
+86,walidboulanouar/freefall,41715,6973,Python,2026-12-15,"The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
+87,JCodesMore/ai-website-cloner-template,41451,6067,TypeScript,2026-03-13,Clone any website with one command using AI coding agents
+88,Yeachan-Heo/oh-my-claudecode,41417,3684,TypeScript,2026-01-09,Teams-first Multi-agent orchestration for Claude Code
+89,codewhale-hq/Codewhale,41313,3610,Rust,2026-01-19,"Open-source agent for terminal, web, and desktop. Contributions always welcome!"
+90,alchaincyf/nuwa-skill,41092,5142,Python,2026-04-05,你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.
+91,virgiliojr94/book-to-skill,40797,4395,Python,2026-05-01,"Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents."
+92,elementalsouls/Claude-BugHunter,40616,3523,Python,2026-05-05,"A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
+93,vorssaint/vorssaint-utils,39842,2243,Swift,2026-06-12,Free and open-source macOS menu bar toolkit.
+94,KnifeLemon/Filee,38877,2199,C#,2026-09-29,"Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.."
+95,webadderallorg/Recordly,38838,3239,TypeScript,2026-03-12,Create polished demo videos without editing skills. Mac/Windows/Linux
+96,agentscope-ai/QwenPaw,38699,3382,Python,2026-02-24,"Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities."
+97,anthropics/knowledge-work-plugins,38571,4358,Python,2026-01-23,Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork
+98,block/buzz,38211,4979,Rust,2026-03-06,A hive mind communication platform
+99,anywhere-labs/dsh-desktop,38147,1716,TypeScript,2026-08-13,为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。
+100,mukul975/Anthropic-Cybersecurity-Skills,38069,4694,Python,2026-02-25,"817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0"
