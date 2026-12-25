@@ -1498,5 +1498,25 @@
  "daedlock": {
   "x": "0xdlock",
   "checked": "2026-12-24"
+ },
+ "Taichu-AI": {
+  "x": null,
+  "checked": "2026-12-25"
+ },
+ "cvhris144": {
+  "x": null,
+  "checked": "2026-12-25"
+ },
+ "yushu-ing": {
+  "x": null,
+  "checked": "2026-12-25"
+ },
+ "Cosmo": {
+  "x": "maccosmo",
+  "checked": "2026-12-25"
+ },
+ "museaigen": {
+  "x": null,
+  "checked": "2026-12-25"
  }
 }
