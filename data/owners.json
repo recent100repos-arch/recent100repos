@@ -729,7 +729,7 @@
  },
  "DeadInternetStudios": {
   "x": null,
-  "checked": "2026-11-28"
+  "checked": "2026-12-31"
  },
  "joshpuckett": {
   "x": null,
@@ -805,7 +805,7 @@
  },
  "xikhar": {
   "x": "xikhar",
-  "checked": "2026-12-01"
+  "checked": "2026-12-31"
  },
  "gelenmedya": {
   "x": null,
@@ -821,7 +821,7 @@
  },
  "anomalyco": {
   "x": "anomalyco",
-  "checked": "2026-12-01"
+  "checked": "2026-12-31"
  },
  "peak85-sketch": {
   "x": null,
@@ -1626,5 +1626,17 @@
  "constantterm": {
   "x": null,
   "checked": "2026-12-30"
+ },
+ "meta": {
+  "x": "MetaOpenSource",
+  "checked": "2026-12-31"
+ },
+ "MiG-NJU": {
+  "x": null,
+  "checked": "2026-12-31"
+ },
+ "brocketdesign": {
+  "x": null,
+  "checked": "2026-12-31"
  }
 }
