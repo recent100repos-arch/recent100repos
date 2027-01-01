@@ -1,5 +1,5 @@
 {
- "computed": "2026-12-01",
+ "computed": "2027-01-01",
  "languages": [
   "Python",
   "TypeScript",
@@ -9,12 +9,12 @@
   "HTML",
   "Swift",
   "C",
-  "Shell",
   "Kotlin",
   "C++",
+  "Shell",
   "C#",
-  "CSS",
   "Java",
+  "CSS",
   "Dart"
  ]
 }
