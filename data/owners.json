@@ -345,7 +345,7 @@
  },
  "block": {
   "x": "blockopensource",
-  "checked": "2026-11-28"
+  "checked": "2027-01-02"
  },
  "webadderallorg": {
   "x": null,
@@ -941,7 +941,7 @@
  },
  "ccch1mneyyy": {
   "x": null,
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "lobomfz": {
   "x": null,
@@ -956,8 +956,8 @@
   "checked": "2026-12-03"
  },
  "wrong-nebula": {
-  "x": null,
-  "checked": "2026-12-03"
+  "x": "wrongnebula",
+  "checked": "2027-01-02"
  },
  "serveroshq": {
   "x": "TheServerOS",
@@ -1654,5 +1654,21 @@
  "markmini1234": {
   "x": null,
   "checked": "2027-01-01"
+ },
+ "colombo-77": {
+  "x": null,
+  "checked": "2027-01-02"
+ },
+ "AliSharjeell": {
+  "x": "alisharjeel",
+  "checked": "2027-01-02"
+ },
+ "LocalMaxxer": {
+  "x": null,
+  "checked": "2027-01-02"
+ },
+ "AgentlyLabs": {
+  "x": "agently_ai",
+  "checked": "2027-01-02"
  }
 }
